@@ -14,4 +14,4 @@ Essendo lo scopo del fornitore di informazioni programmare in BASIC, il nome da 
 
 Entra in [[INIZIARE.BAS]] per cominciare...
 
-https://stigc.dk/c64/basic/?s=24zJUCODi4gIA
+https://stigc.dk/c64/basic/?s=2M1QIdg7yDPPkAgIA
