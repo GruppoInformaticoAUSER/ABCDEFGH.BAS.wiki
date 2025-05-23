@@ -12,6 +12,4 @@ Per esempio INIZIARE.DOC è un documento completo.
 Il nome dopo il punto spiega che tipo di documento è in questione.
 Essendo lo scopo del fornitore di informazioni programmare in BASIC, il nome da sviluppare è INIZIARE.BAS (il primo passo per la programmazione).
 
-Entra in [[INIZIARE.BAS]] per cominciare...
-
-https://stigc.dk/c64/basic/?s=2M1QIdg7yDPPkAgIA
+Per cominciare: https://stigc.dk/c64/basic/?s=2M1QIdg7yDPPkAgIA
